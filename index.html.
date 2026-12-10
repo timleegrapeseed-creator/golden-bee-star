@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Bee Star</title>
+<style>
+body {
+  background: #FFD700;
+  color: #21164F;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+}
+</style>
+</head>
+<body>
+<h1>GOLDEN BEE STAR</h1>
+<h2>Daily English</h2>
+<p>Listen • Read • Speak</p>
+<p>Coming soon!</p>
+</body>
+</html>
